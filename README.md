@@ -1,4 +1,4 @@
-# Amazon Fine Food Reviews – Text Summarization Using LSTM and Attention
+# Text Summarization Using LSTM and Attention
 
 ## 📌 Project Overview
 
